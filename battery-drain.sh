@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # battery-drain
 # Problem: your laptop battery dies too fast and you do not know what
 # is draining it. This script shows battery health/state and lists the
